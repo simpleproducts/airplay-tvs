@@ -1,0 +1,30 @@
+{
+  "title": "Which TVs and monitors have AirPlay, by brand and year",
+  "upload_type": "dataset",
+  "description": "<p>Which TVs and smart monitors have AirPlay built in, by maker and model year, according to the makers' own pages: one row per group of models, with what the maker's page says about AirPlay, the page(s) it comes from and the day it was read. A page's silence is never written as \"no\". CSV, UTF-8, one header row; the same file as https://screencommand.app/airplay-tvs.csv.</p><p>The readable tables and how the data was collected: <a href=\"https://screencommand.app/airplay-tvs\">https://screencommand.app/airplay-tvs</a>. The columns are described in README.md.</p>",
+  "creators": [
+    {
+      "name": "Simple Products"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "AirPlay",
+    "AirPlay 2",
+    "smart TV",
+    "smart monitor",
+    "television",
+    "Apple",
+    "screen mirroring",
+    "consumer electronics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://screencommand.app/airplay-tvs",
+      "relation": "isDocumentedBy"
+    }
+  ],
+  "notes": "Under CC BY 4.0, credit \"ScreenCommand (screencommand.app)\" and link https://screencommand.app/airplay-tvs."
+}

@@ -1,0 +1,24 @@
+# Citation metadata (https://citation-file-format.github.io). When the monthly sync changes the CSV, it sets
+# `version` to the newest `checked` date in the file and `date-released` to the day of the sync.
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below. The CC BY 4.0 licence asks you to credit \"ScreenCommand (screencommand.app)\" and link https://screencommand.app/airplay-tvs."
+type: dataset
+title: "Which TVs and monitors have AirPlay, by brand and year"
+abstract: "Which TVs and smart monitors have AirPlay built in, by maker and model year, according to the makers' own pages: one row per group of models, with what the maker's page says about AirPlay, the page(s) it comes from and the day it was read. A page's silence is never written as \"no\". CSV, UTF-8, one header row; the same file as https://screencommand.app/airplay-tvs.csv."
+authors:
+  - name: "Simple Products"
+    website: "https://simpleproducts.studio"
+version: "2026-12-06"
+date-released: "2026-12-11"
+license: CC-BY-4.0
+url: "https://screencommand.app/airplay-tvs"
+repository-code: "https://github.com/simpleproducts/airplay-tvs"
+keywords:
+  - "AirPlay"
+  - "AirPlay 2"
+  - "smart TV"
+  - "smart monitor"
+  - "television"
+  - "Apple"
+  - "screen mirroring"
+  - "consumer electronics"
